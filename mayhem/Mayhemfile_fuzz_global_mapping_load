@@ -1,0 +1,9 @@
+project: savantenvs/glim
+target: fuzz_global_mapping_load
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_global_mapping_load/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build/bin/fuzz_global_mapping_load
+    libfuzzer: true
+    timeout: 10

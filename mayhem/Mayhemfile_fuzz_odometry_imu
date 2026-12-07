@@ -1,0 +1,9 @@
+project: savantenvs/glim
+target: fuzz_odometry_imu
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_odometry_imu/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build/bin/fuzz_odometry_imu
+    libfuzzer: true
+    timeout: 10
